@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#102a26">
+    <title>Le Garage Vélo — votre place en gare</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+    <a class="brand" href="/" aria-label="Le Garage Vélo, accueil">
+        <span class="brand-mark" aria-hidden="true">gv</span>
+        <span>le garage <strong>vélo</strong></span>
+    </a>
+    <span class="demo-badge"><span aria-hidden="true"></span> Démo locale</span>
+</header>
+
+<main>
+    <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span> LA GARE, SANS LE STRESS</p>
+            <h1 id="page-title">Votre vélo a<br>sa place <em>en gare.</em></h1>
+            <p class="hero-description">Réservez un emplacement sécurisé pour aujourd’hui ou un prochain départ. Simplement.</p>
+            <div class="hero-note">
+                <span class="note-icon" aria-hidden="true">↗</span>
+                <span>Une place réservée, c’est un vélo qui voyage l’esprit léger.</span>
+            </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+            <div class="sun"></div>
+            <div class="art-label">LE BON DÉPART<br>COMMENCE ICI</div>
+            <svg viewBox="0 0 540 380" role="img">
+                <path class="art-track" d="M22 315h500M65 327h448M106 339h403"/>
+                <path class="station-roof" d="M175 164h239l42 48H134z"/>
+                <path class="station-wall" d="M151 212h278v117H151z"/>
+                <path class="station-window" d="M176 232h66v97h-66zM265 232h67v97h-67zM355 232h48v97h-48z"/>
+                <path class="station-detail" d="M176 252h66M265 252h67M355 252h48"/>
+                <path class="bike" d="M190 265a47 47 0 1 0 94 0 47 47 0 1 0-94 0Zm166 0a47 47 0 1 0 94 0 47 47 0 1 0-94 0ZM237 265l45-76 41 76h-86l45-76h43l31 76m-31-76h41m-4-10h18"/>
+                <circle class="bike-accent" cx="282" cy="189" r="8"/>
+            </svg>
+            <div class="art-sticker">EN ROUTE<br><strong>!</strong></div>
+        </div>
+    </section>
+
+    <section class="booking-layout" aria-label="Réserver une place">
+        <div class="booking-card">
+            <div class="section-heading">
+                <span class="step-number">01</span>
+                <div>
+                    <p class="eyebrow">ON S’OCCUPE DE VOUS</p>
+                    <h2>Choisissez votre départ</h2>
+                </div>
+            </div>
+            <form id="booking-form">
+                <label for="station">Votre gare</label>
+                <div class="select-wrap">
+                    <span class="field-icon" aria-hidden="true">⌖</span>
+                    <select id="station" name="station" required></select>
+                    <span class="select-arrow" aria-hidden="true">⌄</span>
+                </div>
+                <label for="date">Votre date</label>
+                <div class="date-wrap">
+                    <span class="field-icon" aria-hidden="true">▦</span>
+                    <input id="date" name="date" type="date" required>
+                </div>
+                <div id="availability" class="availability" aria-live="polite">
+                    <span class="availability-dot"></span>
+                    <span>Sélectionnez une gare et une date.</span>
+                </div>
+                <button id="reserve-button" class="button button-primary" type="submit">
+                    Réserver ma place <span aria-hidden="true">↗</span>
+                </button>
+                <p class="form-footnote"><span aria-hidden="true">♧</span> Gratuit pour cette démonstration</p>
+            </form>
+        </div>
+
+        <aside class="journey-card">
+            <div class="journey-top">
+                <div class="step-number">02</div>
+                <span class="journey-icon" aria-hidden="true">↗</span>
+            </div>
+            <p class="eyebrow">VOTRE PROCHAIN VOYAGE</p>
+            <h2>Un peu de liberté<br>sur deux roues.</h2>
+            <p>Votre réservation vous attend ici. Vous pourrez la retrouver et libérer votre place en un instant.</p>
+            <div class="journey-route">
+                <span class="route-dot"></span>
+                <span class="route-line"></span>
+                <span class="route-dot route-dot-end"></span>
+                <span class="route-label route-start">MAISON</span>
+                <span class="route-label route-end">LA SUITE</span>
+            </div>
+            <span class="journey-foot">Le voyage commence au garage.</span>
+        </aside>
+    </section>
+
+    <section class="reservations-section" aria-labelledby="reservations-title">
+        <div class="reservations-heading">
+            <div>
+                <p class="eyebrow">VOTRE ESPACE</p>
+                <h2 id="reservations-title">Mes réservations <span id="reservation-count" class="count-pill">0</span></h2>
+            </div>
+            <p>Vos places réservées apparaîtront ici.</p>
+        </div>
+        <div id="reservations" class="reservations-list" aria-live="polite">
+            <div class="empty-state">Vous n’avez pas encore de réservation. Choisissez une gare pour commencer.</div>
+        </div>
+    </section>
+</main>
+<footer>
+    <a class="brand footer-brand" href="/"><span class="brand-mark" aria-hidden="true">gv</span><span>le garage <strong>vélo</strong></span></a>
+    <span>La bonne place pour partir du bon pied.</span>
+    <span class="footer-status"><span aria-hidden="true"></span> Service de démonstration</span>
+</footer>
+</body>
+</html>
